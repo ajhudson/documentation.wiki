@@ -5,23 +5,23 @@
 ### Azure Functions
 
 - [Architecture and Anatomy](./Architecture_and_Anatomy)
-- [Bindings](./Bindings.md)
-- [Hosting Plans](./Hosting_Plans.md)
+- [Bindings](./Bindings)
+- [Hosting Plans](./Hosting_Plans)
 
 ### Azure Durable Functions
 
-- [Introduction](./1-Introduction_to_Durable_Functions.md)
-- [Chaining Multiple Functions Together](./2-Chaining_Multiple_Functions_Together.md)
-- [Orchestrator Function Rules](./3-Orchestrator_Function_Rules.md)
-- [Logging in Orchestrator Functions](./4-Logging_in_Orchestrator_Functions.md)
-- [Monitoring Workflows 1: Durable Functions API](./5a-Monitoring_Workflows-Durable_Functions_API.md)
-- [Monitoring Workflows 2: Task Hubs](./5b-Monitoring_Workflows-Task_Hubs.md)
-- [Monitoring Workflows 3: Handling Errors](./5c-Monitoring_Workflows-Handling_Errors.md)
+- [Introduction](./1-Introduction_to_Durable_Functions)
+- [Chaining Multiple Functions Together](./2-Chaining_Multiple_Functions_Together)
+- [Orchestrator Function Rules](./3-Orchestrator_Function_Rules)
+- [Logging in Orchestrator Functions](./4-Logging_in_Orchestrator_Functions)
+- [Monitoring Workflows 1: Durable Functions API](./5a-Monitoring_Workflows-Durable_Functions_API)
+- [Monitoring Workflows 2: Task Hubs](./5b-Monitoring_Workflows-Task_Hubs)
+- [Monitoring Workflows 3: Handling Errors](./5c-Monitoring_Workflows-Handling_Errors)
 - TO BE CONTINUED
 
 ### Git CLI Tips
 
-- [Checkout a remote branch](./git/Checkout_a_remote_branch.md)
+- [Checkout a remote branch](./git/Checkout_a_remote_branch)
 - [Checkout a PR](./git/Checkout_PR.md)
 - [Deleting Branches](./git/Deleting_branches_in_Git.md)
 - [Filtering Branches](./git/Filter_branches.md)
