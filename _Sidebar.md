@@ -1,5 +1,7 @@
 ## Contents
 
+- [Home](./Home)
+
 ---
 
 ### Azure Functions
