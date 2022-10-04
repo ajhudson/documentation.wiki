@@ -4,7 +4,7 @@
 
 ### Azure Functions
 
-- [Architecture and Anatomy](./Architecture_and_Anatomy)
+- [Architecture and Anatomy](./Azure-Functions---Architecture-and-Anatomy)
 - [Bindings](./Bindings)
 - [Hosting Plans](./Hosting_Plans)
 
