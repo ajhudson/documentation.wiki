@@ -1,5 +1,3 @@
-# Architecture and Anatomy
-
 ## host.json
 
 - Contains global configuration options like what version of runtime to use and application insight options. 
