@@ -144,4 +144,4 @@ is translated to:
 
 ## Anatomy
 
-![image.png](image/image.png)
+![image](https://user-images.githubusercontent.com/15981649/193929064-5b0d5f23-7f40-43d4-81ba-1d4bf67ab4ea.png)
