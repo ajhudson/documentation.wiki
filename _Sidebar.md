@@ -2,8 +2,6 @@
 
 - [Home](./Home)
 
----
-
 ### Azure Functions
 
 - [Architecture and Anatomy](./azure-functions/Architecture_and_Anatomy.md)
