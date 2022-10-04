@@ -6,7 +6,7 @@
 
 - [Architecture and Anatomy](<./Azure-Functions-(Architecture-and-Anatomy)>)
 - [Bindings](<./Azure-Functions-(Bindings)>)
-- [Hosting Plans](<./Azure-Functions(Hosting_Plans)>)
+- [Hosting Plans](<./Azure-Functions-(Hosting_Plans)>)
 
 ### Azure Durable Functions
 
@@ -42,11 +42,11 @@
 
 ### Pair Programming
 
-- [Techniques](.Pair_Programming_Techniques)
+- [Techniques](./Pair-Programming-Techniques)
 
 ### Plant UML
 
-- [Example of Commands](./Plant_UML)
+- [Example of Commands](./Plant-UML)
 
 ### React Design Patterns
 
@@ -62,15 +62,15 @@
 
 ### React / Typescript
 
-- [Configuring Typescript in a React App](./Configuring_Typescript_in_a_React_App)
-- [Creating a React Typescript App with MUI](./Creating_React-Typescript_App_with_Material_UI)
-- [Declaring Components and Props in Typescript](./Declaring_Components_and_Props_in_Typescript)
-- [JSX.Element / ReactNode / ReactElement](./JSX-Element-ReactNode-ReactElement)
-- [React Children Prop](./React_Children)
-- [Tips using Children](./Tips)
-- [Types vs Interfaces](./Types_vs_Interfaces)
-- [Using Hooks with Typescript](./Using_Hooks_with_Typescript)
+- [Configuring Typescript in a React App](<./Typescript-(Configuring_Typescript_in_a_React_App)>)
+- [Creating a React Typescript App with MUI](<./Typescript-(Creating_React-Typescript_App_with_Material_UI)>)
+- [Declaring Components and Props in Typescript](<./Typescript-(Declaring_Components_and_Props_in_Typescript)>)
+- [JSX.Element / ReactNode / ReactElement](<./Typescript-(JSX-Element-ReactNode-ReactElement)>)
+- [React Children Prop](<./Typescript-(React_Children)>)
+- [Tips using Children](<./Typescript-(Tips)>)
+- [Types vs Interfaces](<./Typescript-(Types-vs-Interfaces)>)
+- [Using Hooks with Typescript](<./Typescript-(Using_Hooks_with_Typescript)>)
 
 ### Software Architecture
 
-- [Patterns](./software-architecture/Software_Architecture_Patterns)
+- [Patterns](./Software-Architecture-Patterns)
