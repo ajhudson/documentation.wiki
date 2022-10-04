@@ -42,34 +42,34 @@
 
 ### Pair Programming
 
-- [Techniques](./pair-programming/Pair_Programming_Techniques)
+- [Techniques](.Pair_Programming_Techniques)
 
 ### Plant UML
 
-- [Example of Commands](./plant-uml/Plant_UML)
+- [Example of Commands](./Plant_UML)
 
 ### React Design Patterns
 
-- [Layout Components](./react-design-patterns/1-Layout_Components)
-- [Container Components](./react-design-patterns/2-Container_Components)
-- [Controlled and Uncontrolled Components](./react-design-patterns/3-Controlled_and_Uncontrolled_Components)
-- [Higher Order Components](./react-design-patterns/4-Higher_Order_Components)
-- [Custom Hooks (NOT COMPLETED)](./react-design-patterns/5-Custom_Hooks)
-- [Component Composition](./react-design-patterns/6-Component_Composition)
-- [Recursive Component](./react-design-patterns/7-Recursive_Component)
-- [Partially Applied Components](./react-design-patterns/8-Partially_Applied_Components)
-- [Function as a Child](./react-design-patterns/9-Function_as_a_Child)
+- [Layout Components](./1-Layout_Components)
+- [Container Components](./2-Container_Components)
+- [Controlled and Uncontrolled Components](./3-Controlled_and_Uncontrolled_Components)
+- [Higher Order Components](./4-Higher_Order_Components)
+- [Custom Hooks (NOT COMPLETED)](./5-Custom_Hooks)
+- [Component Composition](./6-Component_Composition)
+- [Recursive Component](./7-Recursive_Component)
+- [Partially Applied Components](./8-Partially_Applied_Components)
+- [Function as a Child](./9-Function_as_a_Child)
 
 ### React / Typescript
 
-- [Configuring Typescript in a React App](./react-typescript/Configuring_Typescript_in_a_React_App)
-- [Creating a React Typescript App with MUI](./react-typescript//Creating_React-Typescript_App_with_Material_UI)
-- [Declaring Components and Props in Typescript](./react-typescript/Declaring_Components_and_Props_in_Typescript)
-- [JSX.Element / ReactNode / ReactElement](./react-typescript/JSX-Element-ReactNode-ReactElement)
-- [React Children Prop](./react-typescript/React_Children)
-- [Tips using Children](./react-typescript/Tips)
-- [Types vs Interfaces](./react-typescript/Types_vs_Interfaces)
-- [Using Hooks with Typescript](./react-typescript/Using_Hooks_with_Typescript)
+- [Configuring Typescript in a React App](./Configuring_Typescript_in_a_React_App)
+- [Creating a React Typescript App with MUI](./Creating_React-Typescript_App_with_Material_UI)
+- [Declaring Components and Props in Typescript](./Declaring_Components_and_Props_in_Typescript)
+- [JSX.Element / ReactNode / ReactElement](./JSX-Element-ReactNode-ReactElement)
+- [React Children Prop](./React_Children)
+- [Tips using Children](./Tips)
+- [Types vs Interfaces](./Types_vs_Interfaces)
+- [Using Hooks with Typescript](./Using_Hooks_with_Typescript)
 
 ### Software Architecture
 
