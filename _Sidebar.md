@@ -11,12 +11,12 @@
 ### Azure Durable Functions
 
 - [Introduction](./Azure-Durable-Functions-1---Introduction-to-Durable-Functions)
-- [Chaining Multiple Functions Together](./Azure-Durable-Functions---2-Chaining-Multiple-Functions-Together)
-- [Orchestrator Function Rules](./Azure-Durable-Functions---3-Orchestrator-Function-Rules)
-- [Logging in Orchestrator Functions](./Azure-Durable-Functions---4-Logging-in-Orchestrator-Functions)
-- [Monitoring Workflows 1: Durable Functions API](./Azure-Durable-Functions---5a-Monitoring-Workflows-Durable-Functions-API)
-- [Monitoring Workflows 2: Task Hubs](./Azure-Durable-Functions---5b-Monitoring-Workflows-Task-Hubs)
-- [Monitoring Workflows 3: Handling Errors](./Azure-Durable-Functions---5c-Monitoring-Workflows-Handling-Errors)
+- [Chaining Multiple Functions Together](./Azure-Durable-Functions-2---Chaining-Multiple-Functions-Together)
+- [Orchestrator Function Rules](./Azure-Durable-Functions-3---Orchestrator-Function-Rules)
+- [Logging in Orchestrator Functions](./Azure-Durable-Functions-4---Logging-in-Orchestrator-Functions)
+- [Monitoring Workflows 1: Durable Functions API](./Azure-Durable-Functions-5a---Monitoring-Workflows-Durable-Functions-API)
+- [Monitoring Workflows 2: Task Hubs](./Azure-Durable-Functions-5b---Monitoring-Workflows-Task-Hubs)
+- [Monitoring Workflows 3: Handling Errors](./Azure-Durable-Functions-5c---Monitoring-Workflows-Handling-Errors)
 - TO BE CONTINUED
 
 ### Git CLI Tips
