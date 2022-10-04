@@ -1,5 +1,3 @@
-# 1. Introduction to Durable Functions
-
 - `DurableClient`
     - Starts new workflows
 
