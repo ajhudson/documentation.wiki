@@ -23,12 +23,13 @@ warning: ignoring broken ref refs/remotes/origin/feature/crm-importer/web-servic
 
 I went to the refs folder under `.git` and **_deleted_** the offending file \(which in this example is called "web\-service\-invoker"\):
 
-![image.png](image/image.png)
+![image](https://user-images.githubusercontent.com/15981649/193929299-897bb95c-3c82-4ee5-884c-912745b3f77c.png)
 
 If you open this file up in Notepad\+\+ it will have a load of 'NULLs' when it should have a hash:
 
 If it does NOT look like the below and does have repeated 'NULL's then this why the reference is broken:
-![image-1.png](image/image-1.png)
+
+![image](https://user-images.githubusercontent.com/15981649/193929338-90d2842c-6468-478f-98da-bbb21bf2be59.png)
 
 Then I did a `git fetch origin` to bring the reference to the branch back:
 
