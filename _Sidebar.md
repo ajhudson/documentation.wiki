@@ -5,8 +5,8 @@
 ### Azure Functions
 
 - [Architecture and Anatomy](<./Azure-Functions-(Architecture-and-Anatomy)>)
-- [Bindings](./Bindings)
-- [Hosting Plans](./Hosting_Plans)
+- [Bindings](<./Azure-Functions-(Bindings)>)
+- [Hosting Plans](<./Azure-Functions(Hosting_Plans)>)
 
 ### Azure Durable Functions
 
