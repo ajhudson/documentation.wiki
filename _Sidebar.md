@@ -52,7 +52,7 @@
 
 - [Layout Components](<./React-Design-Patterns-1-(Layout-Components)>)
 - [Container Components](<./React-Design-Patterns-2-(Container-Components)>)
-- [Controlled and Uncontrolled Components](<./React-Design-Patterns-3-(Controlled-and_Uncontrolled-Components)>)
+- [Controlled and Uncontrolled Components](<./React-Design-Patterns-3-(Controlled-and-Uncontrolled-Components)>)
 - [Higher Order Components](<./React-Design-Patterns-4-(Higher-Order-Components)>)
 - [Custom Hooks (NOT COMPLETED)](<./React-Design-Patterns-5-(Custom-Hooks)>)
 - [Component Composition](<./React-Design-Patterns-6-(Component-Composition)>)
