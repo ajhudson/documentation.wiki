@@ -66,11 +66,12 @@ Here we a component to get data from the API which wraps around a component to d
 For a real world example, take a look at the `withAccessRights` HOC. This component will check to see if a user is allowed to view a component or not. 
 
 If they are, they can view the component: 
-![image.png](image/image.png)
+
+![image](https://user-images.githubusercontent.com/15981649/193929630-2b895f7c-0b0d-42d1-ad05-3ee873e7583d.png)
 
 otherwise they are given a message that they do not have permission to see the component:
 
-![image-1.png](image/image-1.png)
+![image](https://user-images.githubusercontent.com/15981649/193929655-b1146fc7-caa6-4115-92f4-eee52e03ba79.png)
 
 This is the smart consent details component, and at the bottom, instead of just returning it as `export default SmartConsentDetails`, we can see it has been wrapped `withAccessRights`.
 
