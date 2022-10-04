@@ -4,19 +4,19 @@
 
 ### Azure Functions
 
-- [Architecture and Anatomy](./azure-functions/Architecture_and_Anatomy.md)
-- [Bindings](./azure-functions/Bindings.md)
-- [Hosting Plans](./azure-functions/Hosting_Plans.md)
+- [Architecture and Anatomy](./Architecture_and_Anatomy)
+- [Bindings](./Bindings.md)
+- [Hosting Plans](./Hosting_Plans.md)
 
 ### Azure Durable Functions
 
-- [Introduction](./azure-durable-functions/1-Introduction_to_Durable_Functions.md)
-- [Chaining Multiple Functions Together](./azure-durable-functions/2-Chaining_Multiple_Functions_Together.md)
-- [Orchestrator Function Rules](./azure-durable-functions/3-Orchestrator_Function_Rules.md)
-- [Logging in Orchestrator Functions](./azure-durable-functions/4-Logging_in_Orchestrator_Functions.md)
-- [Monitoring Workflows 1: Durable Functions API](./azure-durable-functions/5a-Monitoring_Workflows-Durable_Functions_API.md)
-- [Monitoring Workflows 2: Task Hubs](./azure-durable-functions/5b-Monitoring_Workflows-Task_Hubs.md)
-- [Monitoring Workflows 3: Handling Errors](./azure-durable-functions/5c-Monitoring_Workflows-Handling_Errors.md)
+- [Introduction](./1-Introduction_to_Durable_Functions.md)
+- [Chaining Multiple Functions Together](./2-Chaining_Multiple_Functions_Together.md)
+- [Orchestrator Function Rules](./3-Orchestrator_Function_Rules.md)
+- [Logging in Orchestrator Functions](./4-Logging_in_Orchestrator_Functions.md)
+- [Monitoring Workflows 1: Durable Functions API](./5a-Monitoring_Workflows-Durable_Functions_API.md)
+- [Monitoring Workflows 2: Task Hubs](./5b-Monitoring_Workflows-Task_Hubs.md)
+- [Monitoring Workflows 3: Handling Errors](./5c-Monitoring_Workflows-Handling_Errors.md)
 - TO BE CONTINUED
 
 ### Git CLI Tips
