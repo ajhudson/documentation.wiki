@@ -3,7 +3,7 @@
 When I once got an error like this \(reference names are copied from stackoverflow so ignore them\):
 
 ```
-error: cannot lock ref 'refs/remotes/origin/feature/crm-importer/web-service-invoker': unable to resolve reference 'refs/remotes/origin/feature/crm-importer/web-service-invoker': reference broken 
+error: cannot lock ref 'refs/remotes/origin/feature/crm-importer/web-service-invoker': unable to resolve reference 'refs/remotes/origin/feature/crm-importer/web-service-invoker': reference broken
 From https://gitlab.com/Utilitgroup/Futura
  ! [new branch]      feature/crm-importer/web-service-invoker -> origin/feature/crm-importer/web-service-invoker
   (unable to update local ref)
