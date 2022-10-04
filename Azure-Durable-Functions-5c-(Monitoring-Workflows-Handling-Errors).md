@@ -77,4 +77,4 @@ If an error occurs in an activity function then the starter function will still 
 ```
 
 We can see the error message in the log too:
-![image.png](image/image.png)
+![image](https://user-images.githubusercontent.com/15981649/193928893-c7e7cb24-70f2-425f-98c2-4c5b6e7c913f.png)
