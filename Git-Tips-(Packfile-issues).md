@@ -25,7 +25,7 @@ Go to `C:\Git\Futura\.git\refs\remotes\origin\feature\xptop` and delete the `FUT
 Another `remote prune origin --dry-run` will still report some pack issues.
 
 Try deleting the below from \`C:\\Git\\Futura\\.git\\objects\\pack\`:
-![image.png](image/image.png)
+![image](https://user-images.githubusercontent.com/15981649/193928274-7d8b6e1b-abbe-4a1c-96b0-64bd2e7c69b3.png)
 
 Running `git remote prune origin --dry-run` reports no errors
 
