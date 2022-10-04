@@ -50,15 +50,15 @@
 
 ### React Design Patterns
 
-- [Layout Components](./1-Layout_Components)
-- [Container Components](./2-Container_Components)
-- [Controlled and Uncontrolled Components](./3-Controlled_and_Uncontrolled_Components)
-- [Higher Order Components](./4-Higher_Order_Components)
-- [Custom Hooks (NOT COMPLETED)](./5-Custom_Hooks)
-- [Component Composition](./6-Component_Composition)
-- [Recursive Component](./7-Recursive_Component)
-- [Partially Applied Components](./8-Partially_Applied_Components)
-- [Function as a Child](./9-Function_as_a_Child)
+- [Layout Components](<./React-Design-Patterns-(1-Layout_Components)>)
+- [Container Components](<./React-Design-Patterns-(2-Container_Components)>)
+- [Controlled and Uncontrolled Components](<./React-Design-Patterns-(3-Controlled_and_Uncontrolled_Components)>)
+- [Higher Order Components](<./React-Design-Patterns-(4-Higher_Order_Components)>)
+- [Custom Hooks (NOT COMPLETED)](<./React-Design-Patterns-(5-Custom_Hooks)>)
+- [Component Composition](<./React-Design-Patterns-(6-Component_Composition)>)
+- [Recursive Component](<./React-Design-Patterns-(7-Recursive_Component)>)
+- [Partially Applied Components](<./React-Design-Patterns-(8-Partially_Applied_Components)>)
+- [Function as a Child](<./React-Design-Patterns-(9-Function_as_a_Child)>)
 
 ### React / Typescript
 
