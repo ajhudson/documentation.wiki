@@ -62,14 +62,14 @@
 
 ### React / Typescript
 
-- [Configuring Typescript in a React App](<./Typescript-(Configuring_Typescript_in_a_React_App)>)
-- [Creating a React Typescript App with MUI](<./Typescript-(Creating_React-Typescript_App_with_Material_UI)>)
-- [Declaring Components and Props in Typescript](<./Typescript-(Declaring_Components_and_Props_in_Typescript)>)
+- [Configuring Typescript in a React App](<./Typescript-(Configuring-Typescript-in-a-React-App)>)
+- [Creating a React Typescript App with MUI](<./Typescript-(Creating-React-Typescript-App-with-Material-UI)>)
+- [Declaring Components and Props in Typescript](<./Typescript-(Declaring-Components-and-Props-in-Typescript)>)
 - [JSX.Element / ReactNode / ReactElement](<./Typescript-(JSX-Element-ReactNode-ReactElement)>)
-- [React Children Prop](<./Typescript-(React_Children)>)
+- [React Children Prop](<./Typescript-(React-Children)>)
 - [Tips using Children](<./Typescript-(Tips)>)
 - [Types vs Interfaces](<./Typescript-(Types-vs-Interfaces)>)
-- [Using Hooks with Typescript](<./Typescript-(Using_Hooks_with_Typescript)>)
+- [Using Hooks with Typescript](<./Typescript-(Using-Hooks-with-Typescript)>)
 
 ### Software Architecture
 
