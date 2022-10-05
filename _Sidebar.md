@@ -42,10 +42,10 @@
 
 ### Micro Frontends
 
-- [Design Principles](<./Micro-Frontends-(Design-Principles).md>)
-- [Disadvantages of a Monolithic Frontend](<./Micro-Frontends-(Disadvantages-of-a-Monolithic-Frontend).md>)
-- [Techniques and Technologies](<./Micro-Frontends-(Techniques-and-Technologies).md>)
-- [Example](<./Micro-Frontends-(Example).md>)
+- [Design Principles](<./Micro-Frontends-(Design-Principles)>)
+- [Disadvantages of a Monolithic Frontend](<./Micro-Frontends-(Disadvantages-of-a-Monolithic-Frontend)>)
+- [Techniques and Technologies](<./Micro-Frontends-(Techniques-and-Technologies)>)
+- [Example](<./Micro-Frontends-(Example)>)
 
 ### Pair Programming
 
