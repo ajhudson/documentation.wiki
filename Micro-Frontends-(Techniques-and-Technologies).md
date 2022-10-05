@@ -1,6 +1,6 @@
 # Techniques and Technologies
 
-![image.png](image/image.png)
+![image](https://user-images.githubusercontent.com/15981649/194057574-b8c799e4-ff85-4d59-8e1a-d1fd55745281.png)
 
 Separate Runtime:completely independent with resources that don't share memory and no overlapping variables
 
@@ -14,7 +14,7 @@ The following types of micro\-frontends are going to scored based upon [Design P
 
 ## Micro Apps
 
-![image-1.png](image/image-1.png)
+![image](https://user-images.githubusercontent.com/15981649/194057606-23420e6a-af64-4108-8e60-c136891ae9a3.png)
 
 - You have apps on separate pages
 - Shared components can be used for styles CSS
@@ -40,10 +40,11 @@ The following types of micro\-frontends are going to scored based upon [Design P
 
 ## Web Components
 
-![image-3.png](image/image-3.png)
+![image](https://user-images.githubusercontent.com/15981649/194057633-2a991aee-72a0-42fe-a411-d05ba1c847fa.png)
 
 Each app is rendered as a web component:
-![image-4.png](image/image-4.png)
+
+![image](https://user-images.githubusercontent.com/15981649/194057648-e76725b5-8171-49fe-b8a8-d137beec7942.png)
 
 The advantages are that:
 
@@ -84,7 +85,7 @@ There are types:
 - Server\-side
 - Client\-side
 
-![image-5.png](image/image-5.png)
+![image](https://user-images.githubusercontent.com/15981649/194057679-77c0ba9f-1215-4f6e-9957-c880ce91659d.png)
 
 Application is rendered on the server\-side so the browser has no notion of micro\-frontend. Multiple apps are delivered as one page
 
@@ -109,7 +110,7 @@ Cons:
 - There could be performance issues on the "transclusion" server
 - No native way of doing transclusion \(at least in 2018 when course was created\)
 
-![image-6.png](image/image-6.png)
+![image](https://user-images.githubusercontent.com/15981649/194057706-6fe094a7-6230-47c6-bf1c-32eb40bf0734.png)
 
 For client side we can achieve transclusion by doing this with AJAX. There are still include tags:
 
