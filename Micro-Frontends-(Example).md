@@ -1,5 +1,6 @@
-# Micro Frontend Example
+# Micro Frontend Example (NOTE: NOT YET COMPLETED)
 
+[My example which works but not yet documented](https://github.com/ajhudson/micro-frontend-example)
 [https://github.com/rautio/react\-micro\-frontend\-example](https://github.com/rautio/react-micro-frontend-example) 
 
 1. Create React apps:
