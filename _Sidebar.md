@@ -2,6 +2,10 @@
 
 - [Home](./Home)
 
+### API Design Guidelines
+- [Introduction to Good API Design](API-Design-Guidelines)
+- [Microsoft E-book](https://azure.microsoft.com/mediahandler/files/resourcefiles/api-design/Azure_API-Design_Guide_eBook.pdf)
+
 ### Azure Functions
 
 - [Architecture and Anatomy](<./Azure-Functions-(Architecture-and-Anatomy)>)
