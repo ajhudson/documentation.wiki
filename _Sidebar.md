@@ -40,6 +40,13 @@
 - [View which files changed in last commit](<./Git-Tips-(View-which-files-changes-in-last-commit)>)
 - [When remote ref is lost](<./Git-Tips-(When-remote-ref-is-lost)>)
 
+### Micro Frontends
+
+- [Design Principles](<./Micro-Frontends-(Design-Principles).md>)
+- [Disadvantages of a Monolithic Frontend](<./Micro-Frontends-(Disadvantages-of-a-Monolithic-Frontend).md>)
+- [Techniques and Technologies](<./Micro-Frontends-(Techniques-and-Technologies).md>)
+- [Example](<./Micro-Frontends-(Example).md>)
+
 ### Pair Programming
 
 - [Techniques](./Pair-Programming-Techniques)
